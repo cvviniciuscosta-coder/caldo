@@ -21,5 +21,6 @@
 | 15 | iPhone e Android reais | Leitura, menu e bastidores funcionam | A fazer |
 | 16 | Bloqueador de anúncios ligado | A revista abre e os bastidores avisam se o GTM foi bloqueado | A fazer |
 | 17 | Eventos no GA4 | Mesmos eventos e parâmetros dos bastidores | A fazer |
+| 18 | Janela diminuída com a página aberta | A faixa troca de 728x90 para 320x100, sem corte e sem contar outro carregamento | Passou |
 
 As regras puras têm mais dez testes em `testes/regras.test.js`.

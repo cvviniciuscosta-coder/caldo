@@ -17,10 +17,10 @@
 
 | Parâmetro | Valores |
 |---|---|
-| `banner_posicao` | `capa_topo`, `materia_topo`, `materia_meio`, `materia_fim` |
+| `banner_posicao` | `capa_topo`, `materia_topo`, `materia_meio`, `materia_fim`, `prancha_topo`, `prancha_meio` |
 | `banner_formato` | `728x90`, `320x100` (telas de até 800 px), `300x250` |
 | `banner_campanha` | `cp_acai_mare_cheia`, `cp_escola_primeira_espuma`, `cp_parafina_pe_firme` |
-| `cta_local` | `capa_mar_hoje`, `materia_final` |
+| `cta_local` | `capa_mar_hoje`, `capa_app_mar`, `capa_app_prancha`, `capa_app_escola`, `capa_app_seguranca`, `capa_video_seguranca`, `capa_surfes`, `materia_final`, `guia_prancha` |
 
 ## Contas
 
@@ -30,7 +30,7 @@
 
 ## Cuidados na análise
 
-- No computador, `materia_meio` acompanha a rolagem ao lado do texto. No celular, fica no meio dele. Compare os dois separadamente.
+- No computador, `materia_meio` e `prancha_meio` acompanham a rolagem ao lado do texto. No celular, ficam no meio dele. Compare os dois separadamente.
 - Só entram na conta as pessoas que permitiram a medição.
 - As posições têm campanhas diferentes. Para comparar só a posição, é preciso rodar a mesma campanha em todas.
 - O navegador não percebe se algo cobre o anúncio. Com o aviso ou os bastidores abertos, um anúncio atrás deles ainda pode contar como visto.

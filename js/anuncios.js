@@ -9,10 +9,12 @@ const CAMPANHAS = {
 const PARTE_VISIVEL = 0.5;
 const TEMPO_VISIVEL = 1000;
 
+const telaEstreita = matchMedia("(max-width: 800px)");
+
 function montar(vaga) {
   const c = CAMPANHAS[vaga.dataset.campanha];
-  const estreita = matchMedia("(max-width: 800px)").matches;
-  const formato = vaga.dataset.formato === "faixa" ? (estreita ? "320x100" : "728x90") : "300x250";
+  const formatoCerto = () => vaga.dataset.formato === "faixa" ? (telaEstreita.matches ? "320x100" : "728x90") : "300x250";
+  const formato = formatoCerto();
   const dados = { banner_posicao: vaga.dataset.posicao, banner_formato: formato, banner_campanha: c.id };
   const utm = new URLSearchParams({
     c: vaga.dataset.campanha, utm_source: "caldo", utm_medium: "banner", utm_campaign: c.id, utm_content: dados.banner_posicao,
@@ -24,6 +26,12 @@ function montar(vaga) {
   Medicao.registrar("banner_carregado", dados);
   const banner = vaga.querySelector(".banner");
   banner.addEventListener("click", () => Medicao.registrar("banner_clicado", dados));
+  // Girou o celular ou mudou a janela: troca o tamanho sem contar um carregamento novo.
+  telaEstreita.addEventListener("change", () => {
+    banner.classList.remove(`f${dados.banner_formato}`);
+    dados.banner_formato = formatoCerto();
+    banner.classList.add(`f${dados.banner_formato}`);
+  });
   medirVisao(banner, dados);
 }
 

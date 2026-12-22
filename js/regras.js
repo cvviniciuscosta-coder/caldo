@@ -1,6 +1,6 @@
 /* Regras da medição. São funções puras: não mexem na página, por isso dá para testar sem navegador. */
 (function (raiz) {
-  const POSICOES = ["capa_topo", "materia_topo", "materia_meio", "materia_fim"];
+  const POSICOES = ["capa_topo", "materia_topo", "materia_meio", "materia_fim", "prancha_topo", "prancha_meio"];
   const EVENTOS = {
     banner_carregado: ["banner_posicao", "banner_formato", "banner_campanha"],
     banner_visivel: ["banner_posicao", "banner_formato", "banner_campanha", "segundos_ate_ver"],

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 1060" role="img" aria-label="Prancha de surf com etiqueta de nunca usada">
+<defs>
+<path id="b" d="M210 16C262 92 334 262 340 486c5 196-28 384-78 506-10 26-28 42-52 42s-42-16-52-42C108 870 75 682 80 486 86 262 158 92 210 16z"/>
+<clipPath id="c"><use href="#b"/></clipPath>
+<linearGradient id="v" x1="0" x2="1"><stop offset="0" stop-color="#17140f" stop-opacity=".20"/><stop offset=".22" stop-color="#17140f" stop-opacity="0"/><stop offset=".6" stop-color="#fff" stop-opacity=".25"/><stop offset=".85" stop-color="#17140f" stop-opacity=".04"/><stop offset="1" stop-color="#17140f" stop-opacity=".28"/></linearGradient>
+</defs>
+<use href="#b" fill="#17140f" opacity=".28" transform="translate(20 16)"/>
+<g clip-path="url(#c)">
+<path fill="#fff6df" d="M0 0h420v1060H0z"/>
+<path fill="#ffd34a" d="M0 560 420 400v96L0 656z"/>
+<path fill="#f08a24" d="M0 656 420 496v50L0 706z"/>
+<path fill="#0f5f5a" d="M0 706 420 546v28L0 734z"/>
+<path fill="#1d3fa8" d="M0 0h420v210C330 150 270 128 210 128S90 150 0 210z"/>
+<path fill="#fff6df" d="M210 12h0z"/>
+<path stroke="#a9793f" stroke-width="4" d="M210 0v1060"/>
+<use href="#b" fill="none" stroke="#1d3fa8" stroke-width="26"/>
+<path fill="url(#v)" d="M80 0h260v1060H80z"/>
+<path fill="#fff" opacity=".5" d="M128 300c-18 90-22 180-16 262 4-96 14-180 34-262z"/>
+</g>
+<g transform="rotate(-24 210 318)"><ellipse cx="210" cy="318" rx="66" ry="40" fill="#c92f1c"/><ellipse cx="210" cy="318" rx="34" ry="15" fill="#fff6df"/></g>
+<g fill="#17140f"><path d="M118 846c-34 16-62 46-74 88 34-8 66-12 86-34z"/><path d="M302 846c34 16 62 46 74 88-34-8-66-12-86-34z"/><path d="M203 884c-6 42-6 74 7 104 13-30 13-62 7-104z"/></g>
+<g transform="rotate(9 300 640)"><path d="M250 640c34-34 52-40 70-30" fill="none" stroke="#17140f" stroke-width="4"/><path d="M268 650 296 622h112v84H296l-28-28z" fill="#fff" stroke="#17140f" stroke-width="5" stroke-linejoin="round"/><circle cx="288" cy="664" r="6" fill="#17140f"/><g font-family="Arial Narrow,Arial,sans-serif" font-weight="700" font-size="26" fill="#17140f"><text x="304" y="658">nunca</text><text x="304" y="688">usada</text></g></g>
+</svg>
